@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/97697/kaz/18.12.2015
   rus: https://zan.gov.kz/client/#!/doc/97697/rus/18.12.2015
+repealed_on: 2016-06-28
+repealed_by:
+  code: '103592'
+  key: G16UB00317M
+  requisite: Решение Арысского городского маслихата Южно-Казахстанской области от 20 июня 2016 года № 3/17-VI
+  title:
+    rus: О признании утратившими силу некоторых решений Арысского городского маслихата
+    kaz: Арыс қалалық мәслихатының кейбiр шешiмдерiнiң күшi жойылды деп тану туралы
+  link: https://zan.gov.kz/client/#!/doc/103592/rus
