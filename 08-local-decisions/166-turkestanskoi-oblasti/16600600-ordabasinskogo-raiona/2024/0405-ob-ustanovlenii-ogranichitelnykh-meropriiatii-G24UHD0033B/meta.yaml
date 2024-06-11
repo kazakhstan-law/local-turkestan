@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/195476/kaz/05.04.2024
   rus: https://zan.gov.kz/client/#!/doc/195476/rus/05.04.2024
+repealed_on: 2024-06-12
+repealed_by:
+  code: '197566'
+  key: G24UHD0052B
+  requisite: Решение акима сельского округа Караспан Ордабасинского района Туркестанской области от 11 июня 2024 года № 52
+  title:
+    rus: О снятии ограничительных мероприятий
+    kaz: Шектеу шараларын алу туралы
+  link: https://zan.gov.kz/client/#!/doc/197566/rus
