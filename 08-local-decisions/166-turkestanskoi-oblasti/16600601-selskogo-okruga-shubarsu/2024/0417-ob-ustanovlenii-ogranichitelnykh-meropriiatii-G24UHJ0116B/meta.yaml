@@ -23,3 +23,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/195713/kaz/17.04.2024
   rus: https://zan.gov.kz/client/#!/doc/195713/rus/17.04.2024
+repealed_on: 2024-06-18
+repealed_by:
+  code: '197682'
+  key: G24UHJ0176B
+  requisite: Решение акима сельского округа Шубарсу Ордабасинского района Туркестанской области от 12 июня 2024 года № 176
+  title:
+    rus: О снятии ограничительных мероприятий
+    kaz: Шектеу шараларын алу туралы
+  link: https://zan.gov.kz/client/#!/doc/197682/rus
