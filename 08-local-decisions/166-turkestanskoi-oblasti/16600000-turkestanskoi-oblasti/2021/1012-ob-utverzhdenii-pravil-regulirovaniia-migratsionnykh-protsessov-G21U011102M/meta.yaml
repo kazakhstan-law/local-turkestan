@@ -24,3 +24,12 @@ version_date:
 source:
   kaz: https://zan.gov.kz/client/#!/doc/159550/kaz/12.10.2021
   rus: https://zan.gov.kz/client/#!/doc/159550/rus/12.10.2021
+repealed_on: 2024-10-15
+repealed_by:
+  code: '201306'
+  key: G24U012160M
+  requisite: Решение Туркестанского областного маслихата от 30 сентября 2024 года № 12/160-VIII
+  title:
+    rus: Об утверждении Правил регулирования миграционных процессов в Туркестанской области
+    kaz: Түркістан облысындағы көші-қон процестерін реттеу қағидаларын бекіту туралы
+  link: https://zan.gov.kz/client/#!/doc/201306/rus
