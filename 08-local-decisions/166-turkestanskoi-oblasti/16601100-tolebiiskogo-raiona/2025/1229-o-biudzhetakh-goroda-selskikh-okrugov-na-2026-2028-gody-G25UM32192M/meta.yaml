@@ -17,9 +17,24 @@ versions:
   languages:
   - kaz
   - rus
+- date: 2026-06-09
+  languages:
+  - kaz
+  - rus
+  cause:
+    code: '226568'
+    key: G26UM37222M
 version_date:
-  kaz: 2025-12-29
-  rus: 2025-12-29
+  kaz: 2026-06-09
+  rus: 2026-06-09
 source:
-  kaz: https://zan.gov.kz/client/#!/doc/221112/kaz/29.12.2025
-  rus: https://zan.gov.kz/client/#!/doc/221112/rus/29.12.2025
+  kaz: https://zan.gov.kz/client/#!/doc/221112/kaz/09.06.2026
+  rus: https://zan.gov.kz/client/#!/doc/221112/rus/09.06.2026
+caused_by:
+  code: '226568'
+  key: G26UM37222M
+  requisite: Решение Толебийского районного маслихата Туркестанской области от 9 июня 2026 года № 37/222-VIII
+  title:
+    rus: О внесении изменений в бюджеты города, сельских округов Толебийского районного маслихата от 29 декабря 2025 года № 32/192-VIII на 2026-2028 годы
+    kaz: Төлеби аудандық мәслихатының 2025 жылғы 29 желтоқсандағы № 32/192-VIII «2026-2028 жылдарға арналған қала, ауылдық округтер бюджеттеріне өзгерістер еңгізу туралы»
+  link: https://zan.gov.kz/client/#!/doc/226568/rus
