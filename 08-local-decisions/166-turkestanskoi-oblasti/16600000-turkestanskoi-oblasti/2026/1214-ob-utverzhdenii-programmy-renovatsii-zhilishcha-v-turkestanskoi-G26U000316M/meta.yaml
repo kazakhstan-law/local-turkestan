@@ -1,0 +1,25 @@
+key: G26U000316M
+akn: /akn/kz/act/2026-12-14/G26U000316M
+act_code: '234540'
+requisite: Решение Туркестанского областного маслихата от 14 декабря 2026 года № 3/16-ІХ
+title:
+  rus: Об утверждении Программы реновации жилища в Туркестанской области
+  kaz: Түркістан облысында тұрғынжайды реновациялау бағдарламасын бекіту туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-14
+in_force_from: 2027-01-08
+approved_by:
+- '166000000002'
+versions:
+- date: 2026-12-14
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-14
+  rus: 2026-12-14
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/234540/kaz/14.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/234540/rus/14.12.2026

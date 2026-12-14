@@ -1,0 +1,25 @@
+key: G26URF00102
+akn: /akn/kz/act/2026-12-14/G26URF00102
+act_code: '235366'
+requisite: Решение акима Иассыского сельского округа Сауранского района Туркестанской области от 14 декабря 2026 года № 102
+title:
+  rus: О присвоении наименований безымянным улицам в населенном пункте Еңбекші Дихан
+  kaz: Еңбекші Дихан елді мекеніндегі атауы жоқ көшелерге атау беру туралы
+form: РЕШ
+type_codes:
+- РЕШ
+approved_on: 2026-12-14
+in_force_from: 2027-01-11
+approved_by:
+- '166019006002'
+versions:
+- date: 2026-12-14
+  languages:
+  - kaz
+  - rus
+version_date:
+  kaz: 2026-12-14
+  rus: 2026-12-14
+source:
+  kaz: https://zan.gov.kz/client/#!/doc/235366/kaz/14.12.2026
+  rus: https://zan.gov.kz/client/#!/doc/235366/rus/14.12.2026
